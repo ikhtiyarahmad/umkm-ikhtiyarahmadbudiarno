@@ -78,12 +78,14 @@ export default function Products() {
         </div>
         
         <Dialog open={isDialogOpen} onOpenChange={setIsDialogOpen}>
-          <DialogTrigger asChild>
-            <Button className="gap-2 shadow-lg shadow-primary/20">
-              <Plus size={18} />
-              Tambah Produk
-            </Button>
-          </DialogTrigger>
+          <DialogTrigger
+            render={
+              <Button className="gap-2 shadow-lg shadow-primary/20">
+                <Plus size={18} />
+                Tambah Produk
+              </Button>
+            }
+          />
           <DialogContent className="sm:max-w-[500px]">
             <DialogHeader>
               <DialogTitle>Tambah Produk Baru</DialogTitle>

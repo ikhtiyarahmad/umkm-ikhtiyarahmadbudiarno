@@ -16,11 +16,13 @@ export function Header() {
     <header className="h-16 border-b bg-background/80 backdrop-blur-md sticky top-0 z-30 px-4 lg:px-8 flex items-center justify-between">
       <div className="flex items-center gap-4 flex-1">
         <Sheet open={isMobileMenuOpen} onOpenChange={setIsMobileMenuOpen}>
-          <SheetTrigger asChild>
-            <Button variant="ghost" size="icon" className="lg:hidden">
-              <Menu size={20} />
-            </Button>
-          </SheetTrigger>
+          <SheetTrigger
+            render={
+              <Button variant="ghost" size="icon" className="lg:hidden">
+                <Menu size={20} />
+              </Button>
+            }
+          />
           <SheetContent side="left" className="p-0 w-72">
             <Sidebar onClose={() => setIsMobileMenuOpen(false)} />
           </SheetContent>
